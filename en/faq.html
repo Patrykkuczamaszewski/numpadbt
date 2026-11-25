@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAQ – Numpad BT</title><link rel="stylesheet" href="../style.css"></head>
+<body><main>
+<nav class="lang"><a href="../pl/faq.html">Polski</a><a href="../de/faq.html">Deutsch</a><a href="privacy.html">Privacy policy</a></nav>
+<h1>Numpad BT – questions and troubleshooting</h1>
+
+<h2>Compatibility</h2>
+<details open><summary>“Your phone does not support Bluetooth keyboard mode” – what does it mean?</summary>
+<p>Numpad BT uses the Bluetooth <strong>HID Device</strong> profile, available since Android 9. Some manufacturers
+disable it in their firmware. Then the app cannot work and no setting can change that. That is why compatibility is
+checked <strong>for free, before purchase</strong> – and buying Pro is blocked on such a phone.</p>
+<p>Try: restart the phone, close other “Bluetooth keyboard/mouse” apps and tap “Check again”.</p></details>
+<details><summary>“Bluetooth keyboard mode is busy”</summary>
+<p>Only one app at a time can act as a Bluetooth keyboard. Close other such apps (or restart the phone).</p></details>
+
+<h2>Pairing and connection</h2>
+<details><summary>Pairing with Windows</summary>
+<ol><li>In the app tap <em>BT → Make visible</em>.</li>
+<li>On the PC: <em>Settings → Bluetooth &amp; devices → Add device → Bluetooth</em>.</li>
+<li>Choose the phone and confirm the code on both devices.</li></ol></details>
+<details><summary>Pairing with a Mac</summary>
+<ol><li>In the app tap <em>BT → Make visible</em>.</li>
+<li>On the Mac: <em>System Settings → Bluetooth</em>, click <em>Connect</em> next to the phone.</li>
+<li>If the “Keyboard Setup Assistant” appears, you can close it.</li>
+<li>In the app choose <strong>macOS</strong> for this computer (BT screen).</li></ol></details>
+<details><summary>Connection fails or “Connecting…” never ends</summary>
+<p>Usually the computer remembers the phone from an earlier pairing (e.g. as a phone for file transfer):</p>
+<ol><li>Remove the phone on the computer (Windows: <em>Devices → ⋯ → Remove device</em>; Mac: <em>Bluetooth → ⓘ → Forget</em>).</li>
+<li>Remove the computer on the phone (<em>Settings → Bluetooth → ⚙ → Unpair</em>).</li>
+<li>Pair again <strong>with the app open</strong>.</li></ol></details>
+<details><summary>The connection drops when the screen is off</summary>
+<p>Some phones put apps to sleep aggressively. Disable battery optimisation for Numpad BT
+(<em>Settings → Apps → Numpad BT → Battery → Unrestricted</em>; Samsung: “Never sleeping apps”).</p></details>
+
+<h2>NumLock and Windows / macOS differences</h2>
+<details open><summary>Digits act like arrows / Home / End (Windows)</summary>
+<p>NumLock is off on the computer. Turn on <em>Settings → Auto NumLock</em> in the app – NumLock is sent before a digit.
+The NumLock state is shown in the app as <code>NUM ●</code>.</p></details>
+<details open><summary>How is macOS different?</summary>
+<ul>
+<li><strong>Macs have no NumLock.</strong> Keypad keys always type digits. The code that is NumLock on Windows is the
+<strong>Clear</strong> key on a Mac (it clears e.g. the Calculator result, or a cell in Excel).</li>
+<li>So for a Mac choose <strong>macOS</strong> in the app – it then never sends NumLock automatically, does not probe its
+state, and the key is labelled “Clear”.</li>
+<li>The <strong>Calc</strong> key opens the calculator on Windows; macOS usually ignores it.</li>
+<li>In macros the <code>Win</code> key is <strong>Cmd</strong> on a Mac: copy is <code>Win+C</code>, paste <code>Win+V</code>,
+app switching <code>Win+Tab</code>.</li>
+<li>The keypad decimal key follows the computer's regional settings – the app's calculator can send the separator explicitly.</li>
+</ul></details>
+
+<h2>Pro version</h2>
+<details><summary>New phone / reinstalled the app</summary>
+<p>Sign in to Google Play with the same account. Pro comes back automatically on start; you can also tap
+<em>Settings → Numpad BT Pro → Restore purchase</em>.</p></details>
+<details><summary>Refunds</summary>
+<p>Refunds are handled by Google Play (<a href="https://support.google.com/googleplay/answer/2479637">Google help</a>).
+After a refund, Pro features turn off the next time the app starts with internet access.</p></details>
+<details><summary>Does Pro work offline?</summary>
+<p>Yes. The purchase state is remembered on the phone and checked again on the next connection to Google Play.</p></details>
+
+<h2>Privacy</h2>
+<p>The app collects no personal data; the only exception are anonymous crash reports, which you can turn off.
+Details: <a href="privacy.html">Privacy policy</a>.</p>
+<p class="dim">Contact: <a href="mailto:kuczaadam76@gmail.com">kuczaadam76@gmail.com</a></p>
+</main></body></html>
